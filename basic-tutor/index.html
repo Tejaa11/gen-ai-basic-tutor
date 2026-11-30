@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Python study desk | Basic tutor chatbot</title><link rel="stylesheet" href="../assets/style.css"><script src="../assets/chat.js" defer></script></head>
+<body class="basic-tutor" data-project="basic-tutor"><main><nav><a href="lessons.html">Lesson notes ↗</a></nav>
+<header><p class="kicker">Basic tutor chatbot</p><h1>Python study desk</h1><p class="intro">Explore a Python concept, then practise it with a short question.</p></header>
+<div class="layout"><aside><h2>Try a question</h2><button type="button" class="suggestion">Explain a for loop.</button><button type="button" class="suggestion">How do dictionaries work?</button><button type="button" class="suggestion">Quiz me on lists</button></aside><section class="chat" aria-label="Chat">
+<div class="messages" id="messages" role="log" aria-live="polite"><p class="welcome">What would you like to know?</p></div>
+<form><label for="question">Your question</label><div class="composer"><input id="question" required maxlength="500" autocomplete="off" placeholder="Ask a question…"><button class="send">Send</button></div>
+<label class="toggle"><input type="checkbox" id="generate" checked> Use local AI to explain answers</label>
+<p id="status" role="status"></p></form></section></div></main></body></html>
